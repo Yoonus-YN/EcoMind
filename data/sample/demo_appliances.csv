@@ -1,0 +1,10 @@
+name,category,power_watts,quantity,hours_per_day,flexible_schedule
+Ceiling fan,Cooling,60,3,8,yes
+Refrigerator,Kitchen,150,1,10,no
+LED bulb,Lighting,9,8,5,yes
+Rice cooker,Kitchen,700,1,1,yes
+Electric kettle,Kitchen,1500,1,0.2,yes
+Washing machine,Laundry,500,1,1,yes
+Water pump,Water,750,1,0.7,yes
+Television,Electronics,100,1,4,yes
+Wi-Fi router,Electronics,12,1,24,no
